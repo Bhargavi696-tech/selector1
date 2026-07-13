@@ -29,7 +29,7 @@ p{
     height:35vh;
     border:2px solid black;
     text-align: center;
-    margin-left:210px;
+    
 }
 .container p:nth-child(Even){
     background-color: rgb(78, 205, 224);
@@ -53,6 +53,7 @@ p1{
     margin-top:10px;
     gap:20px;
     display:none;
+    overflow-x:auto;
 
    
 }
